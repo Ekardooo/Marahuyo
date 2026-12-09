@@ -1,16 +1,16 @@
 {
   "orderId": "sample-order",
-  "recipientName": "Lola Remedios",
-  "message": "Mga alaalang buhay na buhay pa rin. Ituro ang camera sa bawat litrato sa iyong pouch.",
+  "recipientName": "Julius and Jolly",
+  "message": "Mga alaalang buhay na buhay pa rin. Ituro ang camera sa iyong litrato.",
   "mindTargetFile": "targets/sample-order.mind",
   "photos": [
     {
       "targetIndex": 0,
-      "title": "Pista sa Baryo",
-      "date": "May 2019",
-      "caption": "Ang saya ng buong pamilya noon.",
-      "videoUrl": "videos/sample-order/01-pista.mp4",
-      "aspectRatio": 1.5,
+      "title": "Kulangot ni Julius",
+      "date": "December 2026",
+      "caption": "Ang lambingan naming dalawa.",
+      "videoUrl": "kulangot.mp4",
+      "aspectRatio": 0.56,
       "thumbnail": "videos/sample-order/01-thumb.jpg",
       "audio": { "enabled": true, "volume": 1 }
     },
