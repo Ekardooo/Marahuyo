@@ -1,0 +1,36 @@
+{
+  "orderId": "sample-order",
+  "recipientName": "Lola Remedios",
+  "message": "Mga alaalang buhay na buhay pa rin. Ituro ang camera sa bawat litrato sa iyong pouch.",
+  "mindTargetFile": "targets/sample-order.mind",
+  "photos": [
+    {
+      "targetIndex": 0,
+      "title": "Pista sa Baryo",
+      "date": "May 2019",
+      "caption": "Ang saya ng buong pamilya noon.",
+      "videoUrl": "videos/sample-order/01-pista.mp4",
+      "aspectRatio": 1.5,
+      "thumbnail": "videos/sample-order/01-thumb.jpg",
+      "audio": { "enabled": true, "volume": 1 }
+    },
+    {
+      "targetIndex": 1,
+      "title": "Unang Hakbang ni Baby",
+      "date": "Dec 2022",
+      "videoUrl": "videos/sample-order/02-baby.mp4",
+      "aspectRatio": 0.8,
+      "thumbnail": "videos/sample-order/02-thumb.jpg",
+      "audio": { "enabled": true, "volume": 1 }
+    },
+    {
+      "targetIndex": 2,
+      "title": "Handaan sa Bahay",
+      "date": "Dec 2024",
+      "videoUrl": "videos/sample-order/03-handaan.mp4",
+      "aspectRatio": 1,
+      "thumbnail": "videos/sample-order/03-thumb.jpg",
+      "audio": { "enabled": false }
+    }
+  ]
+}
