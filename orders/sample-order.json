@@ -9,7 +9,7 @@
       "title": "Kulangot ni Julius",
       "date": "December 2026",
       "caption": "Ang lambingan naming dalawa.",
-      "videoUrl": "kulangot.mp4",
+      "videoUrl": "videos/kulangot.mp4",
       "aspectRatio": 0.56,
       "thumbnail": "videos/sample-order/01-thumb.jpg",
       "audio": { "enabled": true, "volume": 1 }
