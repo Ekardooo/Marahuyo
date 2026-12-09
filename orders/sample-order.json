@@ -1,8 +1,8 @@
 {
-  "orderId": "sample-order",
+  "orderId": "Alaalang Masaya",
   "recipientName": "Julius and Jolly",
   "message": "Mga alaalang buhay na buhay pa rin. Ituro ang camera sa iyong litrato.",
-  "mindTargetFile": "targets/sample-order.mind",
+  "mindTargetFile": "targets/targets.mind.txt",
   "photos": [
     {
       "targetIndex": 0,
